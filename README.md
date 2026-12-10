@@ -35,6 +35,7 @@ Media Platforms
 - [CodePen](https://codepen.io/derektypist)
 - [CodeSignal](https://learn.codesignal.com/profile/cm34eics00015v79eftr7cvuy)
 - [Codewars](https://www.codewars.com/users/derektypist)
+- [v0](https://v0.app/derektypist)
 - [Pinterest - Computer Screenshots](https://uk.pinterest.com/derekthesec/computer-screenshots)
 - [Pinterest - Programming](https://uk.pinterest.com/derekthesec/programming)
 
